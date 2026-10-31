@@ -21,6 +21,7 @@
     "KoreaPrice": "krwExchange",
     "JapanPrice": "jpyExchange",
     "SingaporePrice": "sgdExchange",
+    "SwitzerlandPrice": "chfExchange",
     "MalaysiaPrice": "myrExchange",
     "ThailandPrice": "thbExchange",
     "SalePrice": "usdExchange"

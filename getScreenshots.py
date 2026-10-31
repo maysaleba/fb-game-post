@@ -64,7 +64,10 @@ slug_overrides = {
     "dont-starve-nintendo-edition": "don-t-starve",
     "reaper-tale-of-a-pale-swordsman": "reaper-tale-of-a-pale-swordsman--1",
     "valkyria-chronicles-plus-valkyria-chronicles-4-bundle": "valkyria-chronicles-bundle",
-    "dispatch": "dispatch--3"
+    "dispatch": "dispatch--3",
+    "lynked-banner-of-the-spark-nintendo-edition": "lynked-banner-of-the-spark",
+    "dave-the-diver-nintendo-edition": "dave-the-diver",
+    "dragon-ball-xenoverse-2-for-nintendo": "dragon-ball-xenoverse-2"
 }
 
 def chunked(iterable: List, n: int) -> Iterable[List]:
