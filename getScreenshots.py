@@ -29,6 +29,7 @@ MAX_RETRIES = 5
 
 slug_overrides = {
     "survival-kids": "survival-kids--1",
+    "cult-of-the-lamb-woolhaven-edition": "cult-of-the-lamb-woolhaven",
     "doom": "doom--1",
     "blasphemous-2": "blasphemous-ii",
     "regalia-of-men-and-monarchs-royal-edition": "regalia-royal-edition", 

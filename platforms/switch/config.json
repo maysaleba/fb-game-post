@@ -20,10 +20,10 @@
     "HongKongPrice": "hkdExchange",
     "KoreaPrice": "krwExchange",
     "JapanPrice": "jpyExchange",
-    "SingaporePrice": "sgdExchange",
     "SwitzerlandPrice": "chfExchange",
     "MalaysiaPrice": "myrExchange",
     "ThailandPrice": "thbExchange",
+    "PhilippinesPrice": "phpExchange",
     "SalePrice": "usdExchange"
   },
   "argentina_logic": true,
