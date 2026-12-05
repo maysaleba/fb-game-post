@@ -264,7 +264,7 @@ for game in new_candidates:
 
     if lowest_php_price is not None:
         entry = {
-            "title": game.get("Title", "Unknown"),
+            "title": game.get("Title", "Unknown").replace("~", "-").replace("～", "-"),
             "slug": game.get("slug_clean", ""),
             "release_date": game.get("ReleaseDate", ""),
             "sale_ends": game.get("SaleEnds", ""),
