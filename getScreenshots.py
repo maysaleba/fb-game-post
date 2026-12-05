@@ -68,7 +68,11 @@ slug_overrides = {
     "dispatch": "dispatch--3",
     "lynked-banner-of-the-spark-nintendo-edition": "lynked-banner-of-the-spark",
     "dave-the-diver-nintendo-edition": "dave-the-diver",
-    "dragon-ball-xenoverse-2-for-nintendo": "dragon-ball-xenoverse-2"
+    "dragon-ball-xenoverse-2-for-nintendo": "dragon-ball-xenoverse-2",
+    "granblue-fantasy-relink-endless-ragnarok-standard-edition": "granblue-fantasy-relink-endless-ragnarok",
+    "nba-2k27-vice-city-edition": "nba-2k27",
+    "kingdom-hearts-hd-1-5-2-5-remix": "kingdom-hearts-hd-1-dot-5-plus-2-dot-5-remix",
+    "suikoden-i-and-ii-hd-remaster-for-nintendo-gate-rune-and-dunan-unification-wars": "suikoden-i-and-ii-hd-remaster-gate-rune-and-dunan-unification-wars"
 }
 
 def chunked(iterable: List, n: int) -> Iterable[List]:
